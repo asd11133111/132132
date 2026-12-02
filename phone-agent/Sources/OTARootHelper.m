@@ -731,7 +731,7 @@ static NSInteger gAssetPatchVariant = 0;   // 0 = 补丁 A（只设 audience）�
         chmod([parent fileSystemRepresentation], 0755);
         [fm removeItemAtPath:dst error:nil];
         if (![fm copyItemAtPath:src toPath:dst error:nil]) {
-            printf("copy %s -> %s 失败(%s)\n", [dst UTF8String], strerror(errno));
+            printf("copy %s -> %s 失败(%s)\n", [src UTF8String], [dst UTF8String], strerror(errno));
             return 5;
         }
         chown([dst fileSystemRepresentation], 501, 501);
