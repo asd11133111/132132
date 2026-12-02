@@ -1,0 +1,180 @@
+334 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+335 INFO: Python: 3.13.14
+366 INFO: Platform: Windows-10-10.0.19045-SP0
+366 INFO: Python environment: C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12
+4596 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\26521\\WorkBuddy\\2026-12-01-14-35-56\\xiaowang-ota5\\pc',
+ 'E:\\Users\\26521\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.2\\resources\\app.asar.unpacked\\cli\\vendor\\sandbox-center-runtime-kit\\shim',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python313.zip',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\DLLs',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib',
+ 'E:\\Users\\26521\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.2\\resources\\vendor\\python',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\win32',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\win32\\lib',
+ 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\pythonwin',
+ 'C:\\Users\\26521\\WorkBuddy\\2026-12-01-14-35-56\\xiaowang-ota5\\pc']
+5356 INFO: Appending 'datas' from .spec
+5421 INFO: checking Analysis
+5421 INFO: Building Analysis because Analysis-00.toc is non existent
+5421 INFO: Looking for Python shared library...
+5421 INFO: Using Python shared library: C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12\python313.dll
+5421 INFO: Running Analysis Analysis-00.toc
+5421 INFO: Target bytecode optimization level: 0
+5421 INFO: Initializing module dependency graph...
+5424 INFO: Initializing module graph hook caches...
+5440 INFO: Analyzing modules for base_library.zip ...
+7702 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+8628 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+9932 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+10789 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+11321 INFO: Caching module dependency graph...
+11374 INFO: Analyzing C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\app.py
+11857 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+11980 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+12259 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+12266 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+12696 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+12787 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12790 INFO: SetuptoolsInfo: initializing cached setuptools info...
+14498 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+14609 INFO: Processing standard module hook 'hook-rich.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+15837 INFO: Processing standard module hook 'hook-pygments.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+18798 INFO: Processing standard module hook 'hook-chardet.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21466 INFO: Processing standard module hook 'hook-IPython.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24005 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+24937 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+25198 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+25653 INFO: Processing standard module hook 'hook-wcwidth.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+26937 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+27680 INFO: Processing standard module hook 'hook-jedi.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+37798 INFO: Processing standard module hook 'hook-parso.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+39845 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+39958 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+40717 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+40901 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+41661 INFO: Processing standard module hook 'hook-pydantic.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+42931 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+43959 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+44392 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+47017 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+47502 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+47611 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+47612 INFO: Setuptools: 'backports' appears to be a partial setuptools-vendored copy - extending search paths to ['C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\setuptools\\_vendor\\backports', 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\backports']!
+47621 INFO: Processing standard module hook 'hook-backports.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+48287 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+48347 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+48671 INFO: Processing standard module hook 'hook-dateutil.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+49364 INFO: Processing standard module hook 'hook-uvicorn.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51421 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56164 INFO: Processing standard module hook 'hook-Crypto.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+57952 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+58239 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+58255 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58290 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58292 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+58305 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58307 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+58446 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+58734 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+58737 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58748 INFO: Processing pre-safe-import-module hook 'hook-backports.tarfile.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58750 INFO: Setuptools: 'backports.tarfile' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.backports.tarfile'!
+59236 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59237 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+59851 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59852 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+60766 INFO: Analyzing hidden import 'pymobiledevice3._version'
+60768 INFO: Analyzing hidden import 'pymobiledevice3.cli.activation'
+60782 INFO: Analyzing hidden import 'pymobiledevice3.cli.afc'
+60953 INFO: Analyzing hidden import 'pymobiledevice3.cli.amfi'
+60965 INFO: Analyzing hidden import 'pymobiledevice3.cli.apps'
+61014 INFO: Analyzing hidden import 'pymobiledevice3.cli.backup'
+61486 INFO: Analyzing hidden import 'pymobiledevice3.cli.bonjour'
+61775 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+63607 INFO: Processing standard module hook 'hook-opentelemetry.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+64282 INFO: Analyzing hidden import 'pymobiledevice3.cli.btlogger'
+64364 INFO: Analyzing hidden import 'pymobiledevice3.cli.companion_proxy'
+64370 INFO: Analyzing hidden import 'pymobiledevice3.cli.crash'
+64659 INFO: Analyzing hidden import 'pymobiledevice3.cli.cryptex'
+64666 INFO: Analyzing hidden import 'pymobiledevice3.cli.developer'
+65275 INFO: Processing standard module hook 'hook-av.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+67509 INFO: Analyzing hidden import 'pymobiledevice3.cli.diagnostics'
+67530 INFO: Analyzing hidden import 'pymobiledevice3.cli.doctor'
+67553 INFO: Analyzing hidden import 'pymobiledevice3.cli.idam'
+67558 INFO: Analyzing hidden import 'pymobiledevice3.cli.lockdown'
+67574 INFO: Analyzing hidden import 'pymobiledevice3.cli.mobilesync'
+67588 INFO: Analyzing hidden import 'pymobiledevice3.cli.mounter'
+67600 INFO: Analyzing hidden import 'pymobiledevice3.cli.notification'
+67611 INFO: Analyzing hidden import 'pymobiledevice3.cli.pcap'
+67629 INFO: Analyzing hidden import 'pymobiledevice3.cli.power_assertion'
+67631 INFO: Analyzing hidden import 'pymobiledevice3.cli.processes'
+67634 INFO: Analyzing hidden import 'pymobiledevice3.cli.profile'
+67666 INFO: Analyzing hidden import 'pymobiledevice3.cli.provision'
+67673 INFO: Analyzing hidden import 'pymobiledevice3.cli.restore'
+68032 INFO: Analyzing hidden import 'pymobiledevice3.cli.springboard'
+68038 INFO: Analyzing hidden import 'pymobiledevice3.cli.syslog'
+68058 INFO: Analyzing hidden import 'pymobiledevice3.cli.usbmux'
+68063 INFO: Analyzing hidden import 'pymobiledevice3.cli.version'
+68065 INFO: Analyzing hidden import 'pymobiledevice3.cli.webinspector'
+68557 INFO: Analyzing hidden import 'pymobiledevice3.services.file_relay'
+68560 INFO: Analyzing hidden import 'pymobiledevice3.services.preboard'
+68562 INFO: Analyzing hidden import 'pymobiledevice3.services.storage_mounter_bridge'
+68566 INFO: Analyzing hidden import 'pymobiledevice3.services.timesync'
+68570 INFO: Processing module hooks (post-graph stage)...
+68790 WARNING: Hidden import "_format__mypyc" not found!
+68791 WARNING: Hidden import "ascii__mypyc" not found!
+68792 WARNING: Hidden import "confusion__mypyc" not found!
+68793 WARNING: Hidden import "escape__mypyc" not found!
+68795 WARNING: Hidden import "language__mypyc" not found!
+68796 WARNING: Hidden import "magic__mypyc" not found!
+68797 WARNING: Hidden import "markup__mypyc" not found!
+68799 WARNING: Hidden import "orchestrator__mypyc" not found!
+68800 WARNING: Hidden import "postprocess__mypyc" not found!
+68801 WARNING: Hidden import "statistical__mypyc" not found!
+68802 WARNING: Hidden import "structural__mypyc" not found!
+68803 WARNING: Hidden import "utf1632__mypyc" not found!
+68805 WARNING: Hidden import "utf8__mypyc" not found!
+68806 WARNING: Hidden import "validity__mypyc" not found!
+68815 WARNING: Hidden import "pycparser.lextab" not found!
+68815 WARNING: Hidden import "pycparser.yacctab" not found!
+69447 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks'
+71894 INFO: Performing binary vs. data reclassification (6564 entries)
+74643 INFO: Looking for ctypes DLLs
+74790 WARNING: Ignoring /System/Library/Frameworks/Accelerate.framework/Accelerate imported from C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pymobiledevice3\remote\core_device\vnc_server.py - only basenames are supported with ctypes imports!
+74875 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pymobiledevice3\usb\_iokit.py - only basenames are supported with ctypes imports!
+74875 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pymobiledevice3\usb\_iokit.py - only basenames are supported with ctypes imports!
+74906 INFO: Analyzing run-time hooks ...
+74918 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+74922 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+74926 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+74929 INFO: Including run-time hook 'pyi_rth_traitlets.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+74931 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+74933 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+75128 INFO: Creating base_library.zip...
+75152 INFO: Looking for dynamic libraries
+81008 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\26521\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib\\site-packages\\av.libs']
+81009 INFO: Extra DLL search directories (PATH): []
+84855 INFO: Warnings written to C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\build_v6\小旺数码-电脑端\warn-小旺数码-电脑端.txt
+85128 INFO: Graph cross-reference written to C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\build_v6\小旺数码-电脑端\xref-小旺数码-电脑端.html
+85370 INFO: checking PYZ
+85370 INFO: Building PYZ because PYZ-00.toc is non existent
+85370 INFO: Building PYZ (ZlibArchive) C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\build_v6\小旺数码-电脑端\PYZ-00.pyz
+87164 INFO: Building PYZ (ZlibArchive) C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\build_v6\小旺数码-电脑端\PYZ-00.pyz completed successfully.
+87407 INFO: checking PKG
+87407 INFO: Building PKG because PKG-00.toc is non existent
+87407 INFO: Building PKG (CArchive) 小旺数码-电脑端.pkg
+107111 INFO: Building PKG (CArchive) 小旺数码-电脑端.pkg completed successfully.
+107261 INFO: Bootloader C:\Users\26521\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+107261 INFO: checking EXE
+107261 INFO: Building EXE because EXE-00.toc is non existent
+107261 INFO: Building EXE from EXE-00.toc
+107261 INFO: Copying bootloader EXE to C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\dist_v6\小旺数码-电脑端.exe
+107313 INFO: Copying icon to EXE
+107357 INFO: Copying 0 resources to EXE
+107357 INFO: Embedding manifest in EXE
+107400 INFO: Appending PKG archive to EXE
+107451 INFO: Fixing EXE headers
+107833 INFO: Building EXE from EXE-00.toc completed successfully.
+107969 INFO: Build complete! The results are available in: C:\Users\26521\WorkBuddy\2026-12-01-14-35-56\xiaowang-ota5\pc\dist_v6
