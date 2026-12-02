@@ -1,0 +1,36 @@
+name: Build 小旺数码 IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Randomblock1/theos-action@v1
+
+      - name: Build IPA
+        working-directory: phone-agent
+        run: make clean && make package FINALPACKAGE=1
+
+      - name: Make TIPA
+        working-directory: phone-agent
+        run: cp -f packages/*.ipa "packages/小旺数码-四步版.tipa"
+
+      # 先上传，万一后面校验报红，Artifacts 里也能拿到包
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: 小旺数码-四步版
+          path: |
+            phone-agent/packages/*.ipa
+            phone-agent/packages/*.tipa
+          if-no-files-found: error
+
+      # Info.plist 进包后是二进制 plist，grep 啃不动，交给 plistlib 解析
+      - name: Verify
+        working-directory: phone-agent
+        run: python3 tools/verify_ipa.py packages/*.ipa
